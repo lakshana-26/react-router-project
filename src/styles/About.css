@@ -1,0 +1,18 @@
+.about{
+    padding: 80px;
+    text-align: center;
+    background: linear-gradient(to right, #36d1dc, #5b86e5);
+    height: 80vh;
+    color: white;
+}
+
+.about h1{
+    font-size: 50px;
+}
+
+.about p{
+    font-size: 22px;
+    width: 70%;
+    margin: auto;
+    line-height: 40px;
+}

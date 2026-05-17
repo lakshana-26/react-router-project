@@ -1,0 +1,33 @@
+.contact{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #8e2de2, #4a00e0);
+}
+
+.contact-box{
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-box input,
+.contact-box textarea{
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+
+.contact-box button{
+    padding: 15px;
+    background-color: #4a00e0;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}

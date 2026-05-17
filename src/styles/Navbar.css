@@ -1,0 +1,32 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: linear-gradient(to right, #ff512f, #dd2476);
+}
+
+.navbar h1{
+    color: white;
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: yellow;
+}
